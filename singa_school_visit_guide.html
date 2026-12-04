@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="학부모님을 위한 신가중학교 학교 방문 절차 안내">
+  <title>학교 방문 안내 | 신가중학교</title>
+  <style>
+    :root {
+      --navy: #173b5e;
+      --blue: #28628f;
+      --sky: #eaf3fa;
+      --ink: #243447;
+      --muted: #64748b;
+      --line: #dce5ed;
+      --paper: #ffffff;
+      --bg: #f4f7fa;
+      --gold: #f2c66d;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+    .wrap { width: min(920px, calc(100% - 32px)); margin: 0 auto; }
+    header {
+      color: white;
+      background: linear-gradient(135deg, #173b5e, #28628f);
+      padding: 48px 0 42px;
+    }
+    .school { font-size: .88rem; letter-spacing: .08em; color: #d7e8f5; font-weight: 700; }
+    h1 { margin: 12px 0 10px; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.2; }
+    .intro { margin: 0; max-width: 650px; color: #e6f0f7; font-size: 1.04rem; }
+    .pill {
+      display: inline-block; margin-top: 22px; padding: 7px 13px;
+      border: 1px solid rgba(255,255,255,.4); border-radius: 999px;
+      color: white; font-size: .86rem;
+    }
+    main { padding: 30px 0 54px; }
+    .notice {
+      background: #fff9e9; border: 1px solid #f3dfae; border-radius: 16px;
+      padding: 17px 19px; margin-bottom: 24px;
+    }
+    .notice strong { color: #76520b; }
+    .notice p { margin: 5px 0 0; color: #5f5134; font-size: .95rem; }
+    .section-title { margin: 34px 0 15px; font-size: 1.35rem; color: var(--navy); }
+    .steps { display: grid; gap: 14px; }
+    .step {
+      display: grid; grid-template-columns: 58px 1fr; gap: 16px;
+      background: var(--paper); border: 1px solid var(--line);
+      border-radius: 17px; padding: 20px; box-shadow: 0 4px 14px rgba(23,59,94,.04);
+    }
+    .num {
+      width: 48px; height: 48px; display: grid; place-items: center;
+      border-radius: 15px; background: var(--sky); color: var(--blue);
+      font-size: 1.2rem; font-weight: 800;
+    }
+    .step h3 { margin: 0 0 5px; font-size: 1.12rem; color: var(--navy); }
+    .step p { margin: 0; color: #526174; }
+    .tip { margin-top: 9px; color: var(--blue); font-size: .91rem; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
+    .info {
+      background: white; border: 1px solid var(--line); border-radius: 15px;
+      padding: 18px;
+    }
+    .info h3 { margin: 0 0 7px; font-size: 1rem; color: var(--navy); }
+    .info p { margin: 0; color: #596779; font-size: .94rem; }
+    .emergency {
+      background: var(--navy); color: white; border-radius: 18px;
+      padding: 22px; margin-top: 28px;
+    }
+    .emergency h2 { margin: 0 0 8px; font-size: 1.25rem; }
+    .emergency p { margin: 0; color: #e1edf6; }
+    .contact {
+      margin-top: 16px; background: white; border: 1px dashed #9bb4c9;
+      border-radius: 14px; padding: 17px 19px;
+    }
+    .contact strong { color: var(--navy); }
+    .contact p { margin: 5px 0 0; color: var(--muted); font-size: .92rem; }
+    footer { padding: 22px 0 34px; color: #7a8796; text-align: center; font-size: .85rem; }
+    @media (max-width: 600px) {
+      header { padding: 38px 0 34px; }
+      .step { grid-template-columns: 44px 1fr; gap: 12px; padding: 16px; }
+      .num { width: 40px; height: 40px; border-radius: 12px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: white; }
+      header { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .step, .info, .notice, .emergency { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="school">SINGA MIDDLE SCHOOL · PARENT GUIDE</div>
+      <h1>안전한 학교 방문 안내</h1>
+      <p class="intro">우리 아이들의 안전한 학교생활과 원활한 소통을 위해<br>학교 방문 절차를 안내해 드립니다.</p>
+      <span class="pill">학부모님 방문 전 꼭 확인해 주세요</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="notice" aria-label="방문 전 안내">
+      <strong>방문 전, 먼저 연락해 주세요.</strong>
+      <p>교직원 상담이나 학교 방문이 필요하신 경우, 방문 전에 담임교사 또는 해당 부서와 연락하여 방문 날짜와 시간을 협의해 주세요. 사전 협의 없는 방문은 출입이 제한되거나 대기 시간이 발생할 수 있습니다.</p>
+    </section>
+
+    <h2 class="section-title">학교 방문은 이렇게 진행됩니다</h2>
+    <section class="steps" aria-label="학교 방문 5단계">
+      <article class="step">
+        <div class="num">01</div>
+        <div>
+          <h3>방문 전 사전 연락 및 예약</h3>
+          <p>담임교사 또는 방문하려는 부서에 먼저 연락해 방문 목적과 희망 날짜·시간을 알려 주세요. 학교와 방문 일정을 협의한 뒤 방문해 주세요.</p>
+          <div class="tip">방문 목적과 약속 시간을 미리 확인해 주세요.</div>
+        </div>
+      </article>
+      <article class="step">
+        <div class="num">02</div>
+        <div>
+          <h3>학교 지정 출입구로 방문</h3>
+          <p>방문 당일에는 학교에서 안내한 출입구를 이용해 주세요. 도착하면 배움터지킴이실 또는 방문자 확인 장소에서 방문 절차를 진행합니다.</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="num">03</div>
+        <div>
+          <h3>신분 확인 및 방문 기록 작성</h3>
+          <p>본인 확인을 위해 신분증을 제시하고, 방문 목적과 방문자 정보를 기록해 주세요. 방문자 확인 절차는 학생과 교직원의 안전을 위한 과정입니다.</p>
+          <div class="tip">방문 당일 신분증을 꼭 지참해 주세요.</div>
+        </div>
+      </article>
+      <article class="step">
+        <div class="num">04</div>
+        <div>
+          <h3>방문증 수령 및 착용</h3>
+          <p>확인 절차가 끝나면 방문증을 발급받아 잘 보이도록 착용해 주세요. 학교에서 안내한 장소와 이동 경로를 이용해 주시기 바랍니다.</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="num">05</div>
+        <div>
+          <h3>방문 종료 후 방문증 반납</h3>
+          <p>상담이나 용무를 마친 뒤에는 방문증을 발급 장소에 반납하고 학교 밖으로 이동해 주세요.</p>
+        </div>
+      </article>
+    </section>
+
+    <h2 class="section-title">방문 시 꼭 지켜주세요</h2>
+    <section class="grid">
+      <article class="info">
+        <h3>수업과 교육활동 존중</h3>
+        <p>수업 중인 교실이나 학생 생활공간에 임의로 들어가지 말아 주세요. 교직원의 안내에 따라 지정된 장소에서 상담해 주세요.</p>
+      </article>
+      <article class="info">
+        <h3>방문 장소와 동선 준수</h3>
+        <p>방문 목적과 관계없는 장소에는 출입하지 말아 주세요. 학교 내에서는 안내받은 장소와 이동 경로를 지켜 주세요.</p>
+      </article>
+      <article class="info">
+        <h3>방문증 반드시 착용</h3>
+        <p>학교에 머무는 동안 방문증을 눈에 잘 띄게 착용하고, 귀가할 때 반드시 반납해 주세요.</p>
+      </article>
+      <article class="info">
+        <h3>학생 안전을 위한 협조</h3>
+        <p>방문자 확인과 출입 절차는 모든 학생의 안전을 위한 조치입니다. 불편하시더라도 적극적인 협조를 부탁드립니다.</p>
+      </article>
+    </section>
+
+    <section class="emergency">
+      <h2>긴급한 용무가 있으신가요?</h2>
+      <p>긴급한 상황이나 당일 방문이 꼭 필요한 경우에는 학교 대표전화로 먼저 연락해 상황을 알려 주세요. 학교 담당자의 안내에 따라 주시기 바랍니다.</p>
+    </section>
+
+    <section class="contact">
+      <strong>신가중학교 방문 문의</strong>
+      <p>학교 대표전화: [062-960-7300학교 대표전화 입력]</p>
+      <p>방문 장소 및 출입 방법은 학교의 안내에 따라 주세요.</p>
+    </section>
+  </main>
+
+  <footer>
+    신가중학교 · 학생의 안전과 교육활동 보호를 위해 학부모님의 협조를 부탁드립니다.
+  </footer>
+</body>
+</html>
